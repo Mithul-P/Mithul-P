@@ -1,4 +1,4 @@
-<!-- Profile README for github.com/Mithul-P. Assets live in ./assets (dark + light versions). -->
+<!-- Profile README for github.com/Mithul-P. Assets live in ./assets (dark + light versions). Edit build_assets.py to regenerate them. -->
 
 <a href="https://github.com/Mithul-P">
   <picture>
